@@ -8,7 +8,8 @@
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir ../dist-ssr && node scripts/prerender.mjs",
     "build:client": "vite build",
     "preview": "vite preview",
-    "check": "tsc"
+    "check": "tsc",
+    "check:redirects": "node --experimental-strip-types scripts/check-redirects.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
